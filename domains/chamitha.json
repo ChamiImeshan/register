@@ -1,1 +1,8 @@
-
+{
+  "owner": {
+    "username": "ChamiImeshan"
+  },
+  "records": {
+    "A": ["YOUR_SERVER_IP"]
+  }
+}
